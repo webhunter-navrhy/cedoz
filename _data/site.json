@@ -23,11 +23,7 @@
     }
   },
   "oteviraci_doba": [
-    {
-      "dny": "Mo-Fr",
-      "od": "07:00",
-      "do": "19:00"
-    }
+    "Mo-Fr 07:00-19:00"
   ],
   "sameas": [],
   "cenove_rozpeti": "",
