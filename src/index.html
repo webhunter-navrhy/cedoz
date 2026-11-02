@@ -1,0 +1,65 @@
+{% extends "_base.html" %}
+{% set titulek = 'CEDOZ – cestná nákladná doprava a skladovanie, Trenčiansko' %}
+{% set cesta = '' %}
+{% block obsah %}
+<section class="hero">
+  <div class="hero-foto">{{ img('dodavka.jpg', 'Dodávka na ceste pri západe slnka', sizes='100vw') }}</div>
+  <div class="wrap hero-text">
+    <p class="stitok">Cestná doprava Zverbík · od roku 1992</p>
+    <h1>Vozíme tovar po&nbsp;celom Slovensku.</h1>
+    <p class="uvod">Aj do Česka, Poľska, Maďarska a Rakúska. Pravidelné zásobovanie, rozvozový plán aj vlastný sklad.</p>
+    <p><a class="tlacidlo" href="#kontakt">Nezáväzný dopyt</a></p>
+  </div>
+</section>
+
+<section class="sekcia" id="sluzby">
+  <div class="wrap">
+    <h2>Naše služby</h2>
+    <ol class="trasa" role="list">
+      {% for s in data.sluzby %}<li><h3>{{ s.nazev }}</h3><p>{{ s.popis }}</p></li>{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="sklad-foto" aria-label="Sklad">
+  <div class="sklad-obraz">{{ img('sklad.jpg', 'Vysokozdvižný vozík v sklade s paletami', sizes='100vw') }}</div>
+  <p class="wrap sklad-popis">Viac ako 3 500 m² skladovacích priestorov a kapacita vozového parku 38 EURO paliet. Pracujeme Po – Pi 7:00 – 19:00.</p>
+</section>
+
+<section class="sekcia mapa-sekcia">
+  <div class="wrap mapa-mriezka">
+    <div>
+      <h2>Po celom Slovensku</h2>
+      <p>Pravidelný rozvoz smeruje do veľkoobchodných skladov aj obchodných centier naprieč krajinou. Podľa potreby vozíme aj do Česka, Poľska, Maďarska a Rakúska.</p>
+      <p>Vozidlá sú vybavené GPS navigáciou a mobilným telefónom a tovar je poistený.</p>
+    </div>
+    <div class="mapa">{{ img('mapa.png', 'Mapa Slovenska so šípkami rozvozu', sizes='(min-width: 60rem) 50vw, 100vw') }}</div>
+  </div>
+</section>
+
+<section class="sekcia" id="o-nas">
+  <div class="wrap o-nas">
+    <h2>Rodinná firma s tradíciou</h2>
+    <ol class="cas" role="list">
+      <li><b>1992</b><p>Ján Zverbík zakladá firmu a vozí dvoma vozidlami značky Avia.</p></li>
+      <li><b>2005</b><p>Firma sa mení na spoločnosť s ručením obmedzeným. Názov CEDOZ znamená <i>CE</i>stná <i>DO</i>prava <i>Z</i>verbík.</p></li>
+      <li><b>Dnes</b><p>Prepravu zabezpečuje viac vozidiel s nosnosťou do 1 500 a do 3 500 kg. Firmu vedú Ján a Erich Zverbíkovci.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sekcia kontakt" id="kontakt">
+  <div class="wrap kontakt-mriezka">
+    <div>
+      <h2>Nezáväzný dopyt</h2>
+      <p>Napíšte, čo a odkiaľ kam potrebujete previezť, alebo či hľadáte sklad. Ozveme sa Vám s cenou.</p>
+      <div class="pobocky">
+        <div><h3>Sídlo</h3><p>Areál PDP, 913 03 Drietoma<br><a href="tel:+421903731263">+421 903 731 263</a></p></div>
+        <div><h3>Kancelária</h3><p>Kostolná - Záriečie 215, 913 04<br><a href="tel:+421903241725">+421 903 241 725</a></p></div>
+      </div>
+      <p><a href="mailto:zverbik@cedoz.sk">zverbik@cedoz.sk</a></p>
+    </div>
+    {% include "_formular.html" %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+{
+  "znamka": 8,
+  "slabiny": [
+    "Hero na mobilu (390 px, buňka 1): fotka je oříznutá tak, že z auta zbyl jen okraj kabiny u pravé hrany a většinu plochy zabírá obloha. Na mobilu nastavit `object-position` zhruba na 75 % 50 %, aby byla vidět celá kabina s dodávkou, nebo pro mobil použít výřez foto-02 či foto-04.",
+    "Tmavý pás pod fotkou skladu (PC buňka 3, mobil buňka 3): „Pracujeme Po – Pi 7:00 – 19:00“ je slovensky chybná zkratka. Zdroj ve briefu má „Po — Pia“, takže to sjednotit na „Po – Pia 7:00 – 19:00“ i v kontaktu a v JSON-LD (openingHours Mo-Fr 07:00-19:00).",
+    "Sekce Po celom Slovensku na PC (buňka 3): mapa rozvozového plánu je malá (asi 280 px) a kolem textového sloupce zůstává hodně prázdna. Mapu zvětšit aspoň na polovinu šířky kontejneru (cca 600 px) a text zarovnat svisle k ní, aby sekce nesla koncept trasy stejně silně jako linka ve Službách."
+  ],
+  "zavazne": [],
+  "silne": [
+    "Výtky z minulého kola jsou opravené. Služby na PC teď tvoří vodorovnou přerušovanou linku se 4 zastávkami a na mobilu svislou, takže koncept rozvozového plánu drží na obou zařízeních. Rodinná firma má časovou osu 1992 – 2005 – Dnes přes celou šířku.",
+    "Typografie je sjednocená na Archivo (nadpis i text podle qa.json), s tmavě modrým textem #183650 a čitelnou velikostí. Fotka skladu je ztónovaná do navy a ladí s hero.",
+    "Otevírací doba a obě adresy jsou teď ve briefu doložené ze starého webu klienta (web.archive.org), takže nejde o vymyšlená fakta.",
+    "Brand sedí: logo CEDOZ je vlevo v hlavičce, paleta navy #183650 a #538fbc vychází z loga, mapa rozvozového plánu je z původního webu. QA bez chyb a bez přetékání na všech 6 šířkách."
+  ],
+  "verdikt": "Všechny čtyři výtky z minulého kola jsou opravené a nová závažná vada není. Web je čistý, v brandu klienta a má koncept trasy, takže ho lze poslat. Zbývají jen drobnosti: výřez hero na mobilu, zkratka „Po – Pia“ a velikost mapy.",
+  "_hash": "c3a7ea8ee054ab0ff1cec847b40814fc33f6d835"
+}

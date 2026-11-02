@@ -1,0 +1,206 @@
+{
+ "slug": "cedoz",
+ "zdroj_url": "https://cedoz.sk",
+ "firma": "CEDOZ, s.r.o.",
+ "obor": [
+  "stavebnictví a řemesla",
+  "technologie a bezpečnost"
+ ],
+ "ico": "36340618",
+ "ares": null,
+ "kontakty": {
+  "emaily": [
+   "zverbik@cedoz.sk"
+  ],
+  "telefony": [
+   "+421 903 241 725",
+   "+421 903 731 263"
+  ],
+  "adresa": "Sídlo: Areál PDP, 913 03 Drietoma; kancelária: Kostolná - Záriečie 215, 913 04",
+  "socialni_site": []
+ },
+ "logo": {
+  "soubor": "podklady/logo.png",
+  "zdroj": "https://web.archive.org/web/20240918180055im_/http://cedoz.sk/wp-content/uploads/2017/04/logo_cedoz.png",
+  "rozmery": [
+   863,
+   288
+  ]
+ },
+ "barvy": {
+  "css_promenne": {},
+  "z_css": [
+   "#34ccff",
+   "#183650",
+   "#ff0000",
+   "#110077",
+   "#ff9900",
+   "#61a600"
+  ],
+  "z_loga": [
+   "#538fbc"
+  ],
+  "theme_color": null,
+  "doporucene": [
+   "#538fbc",
+   "#34ccff",
+   "#183650"
+  ]
+ },
+ "fotky": [
+  {
+   "soubor": "podklady/foto/foto-01.jpg",
+   "url": "https://web.archive.org/web/20240918180055im_/https://cedoz.sk/wp-content/uploads/2017/04/bigstock-151670504.jpg",
+   "sirka": 3817,
+   "vyska": 2522,
+   "alt": ""
+  },
+  {
+   "soubor": "podklady/foto/foto-02.jpg",
+   "url": "https://web.archive.org/web/20240918180055im_/https://cedoz.sk/wp-content/uploads/revslider/main_slider/slider_1.jpg",
+   "sirka": 1920,
+   "vyska": 900,
+   "alt": ""
+  },
+  {
+   "soubor": "podklady/foto/foto-03.png",
+   "url": "https://web.archive.org/web/20240918180055im_/https://cedoz.sk/wp-content/uploads/2017/04/roozvozovy_plan.png",
+   "sirka": 1300,
+   "vyska": 882,
+   "alt": ""
+  },
+  {
+   "soubor": "podklady/foto/foto-04.jpg",
+   "url": "https://web.archive.org/web/20240918180055im_/https://cedoz.sk/wp-content/uploads/revslider/main_slider/slider_4.jpg",
+   "sirka": 1920,
+   "vyska": 900,
+   "alt": ""
+  }
+ ],
+ "fakta": [
+  {
+   "typ": "h1",
+   "text": "Unbeatable Trucking Service",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "h2",
+   "text": "VÍTAME VÁS NA NAŠEJ STRÁNKE",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "h2",
+   "text": "Naše služby pre Vás",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "h2",
+   "text": "Prečo práve my?",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "h2",
+   "text": "Nezáväzná cenová kalkulácia",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "CESTNÁ NÁKLADNÁ DOPRAVA Našim klientom poskytujeme prepravu vozidlami s nosnosťou do 1500 kg a do 3500 kg. Poistenie vozidiel, respektíve tovaru v nich prepravovaných považujeme za samozrejmosť. Špecializujeme sa na prepravou rôzneho druhu tovaru, aj baleného potravinárskeho tovaru , predovšetkým po Slovensku, ale aj susedných štátoch ( Česko, Poľsko, Maďarsko, Rakúsko ).",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Našim klientom poskytujeme prepravu vozidlami s nosnosťou do 1500 kg a do 3500 kg. Poistenie vozidiel, respektíve tovaru v nich prepravovaných považujeme za samozrejmosť. Špecializujeme sa na prepravou rôzneho druhu tovaru, aj baleného potravinárskeho tovaru , predovšetkým po Slovensku, ale aj susedných štátoch ( Česko, Poľsko, Maďarsko, Rakúsko ).",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "PRAVIDELNÉ ZÁSOBOVANIE Pre klientov zabezpečujeme pravidelný týždenný rozvoz tovaru po rôznych VO skladoch ale aj priamo do obchodných centier po celom Slovensku.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pre klientov zabezpečujeme pravidelný týždenný rozvoz tovaru po rôznych VO skladoch ale aj priamo do obchodných centier po celom Slovensku.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "ROZVOZOVÝ PLÁN Pre zabezpečenie efektivity, čo najnižšej ceny prepravy, a v neposlednej rade aj ochrany životného prostredia, ponúkame prepravu tovaru aj formou „dokládky“ , počas plnenia nášho rozvozového plánu.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pre zabezpečenie efektivity, čo najnižšej ceny prepravy, a v neposlednej rade aj ochrany životného prostredia, ponúkame prepravu tovaru aj formou „dokládky“ , počas plnenia nášho rozvozového plánu.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "PRESKLADNENIE TOVARU Sme pripravení tovar u Vás vyzdvihnúť, preskladniť v našich skladovacích priestoroch o rozlohe 3500 m2 a následne vyexpedovať v súlade s našim rozvozovým plánom, prípadne podľa požiadaviek.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Sme pripravení tovar u Vás vyzdvihnúť, preskladniť v našich skladovacích priestoroch o rozlohe 3500 m2 a následne vyexpedovať v súlade s našim rozvozovým plánom, prípadne podľa požiadaviek.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Starting from loading to unloading and maintaining the highest standards in terms of safety while in transit, we take nothing to chance.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Spoločnosť CEDOZ, s.r.o., sídliaca v Kostolnej-Záriečí, okres Trenčín, je dopravná firma s viac ako 25-ročnou tradíciou.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Firmu založil v roku 1992 p. Ján Zverbík. V tom čase prepravu poskytoval dvoma vozidlami značky Avia. Postupne sa firma zväčšovala a rozrastal sa i vozový park.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "V roku 2005 prešla firma transformáciou na spoločnosť s ručením obmedzeným CEDOZ  ( CE stná DO prava Z verbík). V súčasnosti poskytujeme prepravu viacerými  vozidlami s nosnosťou do 1500 kg a do 3500 kg. Všetky vozidlá sú  vybavené GPS navigáciou, mobilným telefónom a samozrejme poistením prepravovaného tovaru.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Naším poslaním je poskytovať klientom nadštandardné služby v rámci logistiky si zásobovaním na Územie Slovenskej republiky pivo ai susedných Srdnatci. Sme pripravený postarať sa o Vaše náročné výzvy naplniť vaše očakávania.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pre klientov zabezpečujeme pravidelný týždenný rozvoz tovaru po rôznych VO skladoch ale aj priamo do obchodných centier po celom Slovensku.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Pre zabezpečenie efektivity, čo najnižšej ceny prepravy , a v neposlednej rade aj ochrany životného prostredia, ponúkame prepravu tovaru aj formou „dokládky“ počas plnenia nášho rozvozového plánu.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Sme pripravení tovar u Vás vyzdvihnúť, presklaniť v našich skladovacích priestoroch o rozlohe 3500m2 a následne vyexpedovať v súlade s našim rozvozovým plánom, pípadne podľa požiadaviek.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Viac ako 3500m2 skladovacieho priestoru, transportná kapacita vozového parku 38 EURO paliet. Milióny najazdených kilometrov ale hlavne profesionálny prístup a zodpovednosť nás stavia do role dôverihodného partnera Vašej spoločnosti.",
+   "zdroj": "https://cedoz.sk/"
+  },
+  {
+   "typ": "kontakt",
+   "text": "Po — Pia: 7:00 - 19:00; 913 03 Drietoma, Areál PDP; 913 04 Kostolná - Záriečie 215",
+   "zdroj": "https://web.archive.org/web/2024/https://cedoz.sk/ (starý web klienta)"
+  }
+ ],
+ "chybi": [
+  "IČO",
+  "fotky firmy/provozu/produktů (nalezeno 4, potřeba aspoň 6)",
+  "adresa / provozovna",
+  "potvrzení služeb a ceníku (nic nevymýšlet)"
+ ],
+ "popis_webu": "",
+ "otevaci_doba": "Po–Pia 7:00–19:00",
+ "oteviraci_doba": "Po–Pia 7:00–19:00"
+}
