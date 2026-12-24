@@ -13,7 +13,8 @@
       }
       e.preventDefault();
       stav.textContent = 'Odosielam…';
-      fetch(endpoint, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+      var pole = { 'Meno': f.elements.jmeno.value, 'E-mail': f.elements.email.value, 'Telefón': f.elements.telefon.value, 'Správa': f.elements.zprava.value };
+      fetch(endpoint, { method: 'POST', body: JSON.stringify({ type: 'kontakt', fields: pole, page: location.pathname }), headers: { 'Content-Type': 'application/json', Accept: 'application/json' } })
         .then(function (r) { if (!r.ok) throw new Error(r.status); f.reset(); stav.textContent = 'Ďakujeme, správa bola odoslaná.'; })
         .catch(function () { stav.textContent = 'Odoslanie sa nepodarilo. Napíšte nám prosím e-mailom.'; });
     });

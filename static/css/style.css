@@ -145,3 +145,13 @@ h1,h2,h3 { font-weight:700; letter-spacing:-.015em; }
 }
 .hero-foto img { object-position: 72% 50%; }
 @media (min-width:60rem){ .mapa-mriezka{grid-template-columns:5fr 7fr;} .mapa img{width:100%;} }
+
+/* 24. 12. 2026: zastávky přesně na lince, zarovnaná historie a patička, větší popisky formuláře */
+@media (min-width:60rem) {
+  .trasa::before { top:.5rem; }
+  .trasa li::before { left:0; top:0; }
+  .cas li { align-content:start; }
+}
+.paticka .wrap { align-items:center; gap:.25rem 1.5rem; }
+.paticka p { margin:0; }
+.formular label { font-size:1rem; }
